@@ -1,14 +1,14 @@
 package com.BankSystem.Ledger;
 
-import Repositary.AccountRepository;
-import Repositary.RoleRepository;
-import Repositary.UserRepository;
+import com.BankSystem.Ledger.Repositary.AccountRepository;
+import com.BankSystem.Ledger.Repositary.RoleRepository;
+import com.BankSystem.Ledger.Repositary.UserRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import model.Account;
-import model.AppRoles;
-import model.Role;
-import model.User;
+import com.BankSystem.Ledger.model.Account;
+import com.BankSystem.Ledger.model.AppRoles;
+import com.BankSystem.Ledger.model.Role;
+import com.BankSystem.Ledger.model.User;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.security.crypto.password.PasswordEncoder;
