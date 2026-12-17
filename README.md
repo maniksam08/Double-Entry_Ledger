@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📒 Double-Entry Ledger & Reconciliation Engine
+# 📒 Double-Entry Ledger
 
 **A backend-only banking ledger built with Spring Boot: every transaction balanced, every entry traceable, every mismatch caught.**
 
